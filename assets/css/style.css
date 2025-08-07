@@ -1,0 +1,231 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    transition: background-color 0.5s ease;
+}
+
+/* Container for layout */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 8px 20px rgba(2, 0, 0, 0.15);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #333;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+}
+
+h1::after, h2::after, h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background: linear-gradient(90deg, #4a90e2, #357abd);
+    transform: translateX(-100%);
+    animation: slideIn 0.6s forwards;
+}
+
+@keyframes slideIn {
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Input & textarea styling */
+input, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fafafa;
+}
+
+input:focus, textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.6);
+    background-color: #fff;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    background-color: #4a90e2;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.15s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 6px rgba(74,144,226,0.4);
+    user-select: none;
+}
+
+button:hover {
+    background-color: #357abd;
+    box-shadow: 0 6px 15px rgba(53,122,189,0.6);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(53,122,189,0.7);
+}
+
+/* Post Box */
+.post {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.post:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+/* Links */
+a {
+    color: #4a90e2;
+    text-decoration: overline;
+    cursor: pointer;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover, a:focus {
+    color: #357abd;
+    text-decoration: underline;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #4a90e2, #357abd);
+    padding: 10px 20px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    border-bottom: 3px solid #2c5da0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.4s ease;
+}
+p {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    color: #555;
+}
+
+.navbar:hover {
+    background: linear-gradient(90deg, #357abd, #4a90e2);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Footer styling */
+.footer {
+    background-color: #f9e9d241;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+    /* border-top: 3px solid #357abd; */
+    margin-top: 160px;
+    user-select: none;
+    /* box-shadow: 0 -2px 8px rgba(0,0,0,0.1); */
+    transition: background-color 0.3s ease;
+}
+
+.footer:hover {
+    background-color:#ddd;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-weight: 500;
+}
+
+.footer-content .social-links {
+    margin: 10px 0 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.footer-content .social-links a {
+    display: inline-block;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.footer-content .social-links a:hover,
+.footer-content .social-links a:focus {
+    transform: scale(1.15);
+    filter: brightness(1.2);
+}
+
+.social-icon {
+    width: 24px;
+    height: 24px;
+    filter: invert(100%) sepia(0%) saturate(7500%) hue-rotate(152deg) brightness(108%) contrast(102%);
+   
+}
+footer a {
+    color: inherit;
+    text-decoration: none;
+     
+}
+
+
+@media (max-width: 600px) {
+    .footer {
+        font-size: 13px;
+        padding: 15px 10px;
+    }
+    .footer-content .social-links {
+        gap: 15px;
+    }
+    .social-icon {
+        width: 20px;
+        height: 20px;
+    }
+}
+
