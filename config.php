@@ -1,8 +1,8 @@
 <?php
 $servername = "localhost";
-$dbname = "blog_db";
-$dbusername = "root";
-$dbpassword = "Chan@1234";
+$dbname = "DATABASE_NAME";
+$dbusername = "YOUR_USER_NAME";
+$dbpassword = "YOUR_PASSWORD";
 $conn = new mysqli($servername, $dbusername, $dbpassword, $dbname);
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
